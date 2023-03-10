@@ -2,7 +2,7 @@ Using a trait-based approach to building a client in Rust can offer a number of 
 
 Additionally, traits allow for more concise and reusable code, as the same methods can be used across different types. In the case of a client for an API, using traits can help to make the code more modular and easier to maintain, as different components can be separated into their own traits and implemented independently. Overall, a trait-based approach can help to make code more flexible, reusable, and easier to maintain, making it a powerful tool for building robust and scalable software systems.
 
-## Why _**not **_this crate?
+## Why not this crate?
 
 While a trait-based approach can be useful for building a flexible and extensible API client, it is not the only option available. There are several alternative approaches that may be superior depending on the specific use case.
 
@@ -14,7 +14,7 @@ A third alternative approach is to use a more object-oriented style, which can p
 
 Ultimately, the choice of approach will depend on a variety of factors, including the complexity of the API, the desired level of abstraction, and the programming language and tools being used. By understanding the tradeoffs involved in different approaches, developers can make informed decisions about the best approach to use for their specific needs.
 
-# Why _**this **_ crate?
+## Why this crate?
 
 Even though these alternatives are perfectly valid, the trait-based approach used by the OpenAI Rust API client has several benefits that make it a strong choice for many use cases.
 
