@@ -1,3 +1,5 @@
+Using a trait-based approach to building a client in Rust can offer a number of benefits. Traits provide a way to define a set of methods that can be implemented by different types. This allows for greater flexibility and extensibility in the code, as new types can be easily added and integrated with existing functionality. Additionally, traits allow for more concise and reusable code, as the same methods can be used across different types. In the case of a client for an API, using traits can help to make the code more modular and easier to maintain, as different components can be separated into their own traits and implemented independently. Overall, a trait-based approach can help to make code more flexible, reusable, and easier to maintain, making it a powerful tool for building robust and scalable software systems.
+
 ## Why another OpenAI API crate?
 
 While a trait-based approach can be useful for building a flexible and extensible API client, it is not the only option available. There are several alternative approaches that may be superior depending on the specific use case.
@@ -12,7 +14,7 @@ Ultimately, the choice of approach will depend on a variety of factors, includin
 
 Even though these alternatives are perfectly valid, the trait-based approach used by the OpenAI Rust API client has several benefits that make it a strong choice for many use cases.
 
-Akey advantage of the trait-based approach is its flexibility and extensibility. By defining methods using traits, the client can provide a unified and consistent API for different types of requests, while also allowing for easy extension and modification of the underlying implementation. This can help to simplify the codebase and make it easier to reason about, as developers only need to learn a single set of methods that can be reused across different types of requests.
+A key advantage of the trait-based approach is its flexibility and extensibility. By defining methods using traits, the client can provide a unified and consistent API for different types of requests, while also allowing for easy extension and modification of the underlying implementation. This can help to simplify the codebase and make it easier to reason about, as developers only need to learn a single set of methods that can be reused across different types of requests.
 
 Another benefit of the trait-based approach is its modularity and maintainability. By separating different components into their own traits and implementing them independently, the codebase can be broken down into smaller, more manageable pieces that can be tested and maintained separately. This can make it easier to add new functionality and fix bugs, while also reducing the risk of introducing regressions or breaking changes.
 
